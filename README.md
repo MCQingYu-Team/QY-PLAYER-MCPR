@@ -68,7 +68,7 @@ flowchart LR
 | --- | --- |
 | 官网 | <https://www.aqcraft.cn/> |
 | QQ 群 | <https://qm.qq.com/q/UtMBMfsr8m> |
-| 规则与条例 | <https://github.com/MCQingYu-Team/QingYu-docs> |
+| 规则与条例 | <https://wiki.aqcraft.cn> |
 | 封禁系统 | <https://ban.aqcraft.cn/> |
 | 组织主页 | <https://github.com/MCQingYu-Team> |
 
